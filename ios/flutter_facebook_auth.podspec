@@ -21,9 +21,10 @@ Pod::Spec.new do |s|
   s.dependency 'Flutter'
 
 
-  # s.dependency 'FBSDKCoreKit', '~> 15.1.0'
-  s.dependency 'FBSDKLoginKit', '18.1.1'
-  s.platform = :ios, '13.0'
+  # Facebook iOS SDK 19.1.0, bundled: Meta no longer publishes it to the
+  # CocoaPods index. 18.1.0 to 19.0.1 must not be used, see README.md.
+  s.vendored_frameworks = 'Frameworks/*.xcframework'
+  s.platform = :ios, '15.0'
 
   # Flutter.framework does not contain a i386 slice.
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES', 'EXCLUDED_ARCHS[sdk=iphonesimulator*]' => 'i386' }

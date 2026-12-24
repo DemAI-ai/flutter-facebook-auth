@@ -30,6 +30,10 @@ public class SwiftFlutterFacebookAuthPlugin: NSObject, FlutterPlugin, FlutterSce
             options[key] = value
         }
         ApplicationDelegate.shared.application(application,didFinishLaunchingWithOptions: options)
+        // SDK 19 sends screen titles, links and screen layout by default, separately from
+        // automatic event logging. Collection starts after the first frame, so this stops it in time.
+        Settings.shared.isMetaDataCollectionEnabled = false
+        Settings.shared.isAutoLogProductImprovementEnabled = false
         return true
     }
     

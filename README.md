@@ -1,3 +1,24 @@
+# flutter_facebook_auth 7.3.2 with Facebook SDK 19.1.0
+
+Unofficial copy of [flutter_facebook_auth](https://github.com/darwin-morocho/flutter-facebook-auth) 7.3.2 for
+CocoaPods builds. Use the original package once it supports Facebook SDK 19.1.0.
+
+| Changed | Why |
+|---|---|
+| iOS: Facebook SDK 19.1.0 bundled in `ios/Frameworks` | Meta publishes 19.0.1 and later only through Swift Package Manager. Versions 18.1.0 to 19.0.1 can stop an app opening on iOS 17 and 18 ([meta/facebook-ios-sdk#3997](https://github.com/meta/facebook-ios-sdk/issues/3997)) |
+| iOS: minimum version 15.0 | Required by SDK 19.1.0 |
+| iOS: `appSwitch: .enabled` | Login opens the Facebook app when it is installed; needs `fbauth2` in `LSApplicationQueriesSchemes` |
+| iOS: `Package.swift` requires SDK 19.1.0 | Same version with Swift Package Manager (not tested) |
+| Android: `facebook-login` 19.1.0 | Same version as iOS |
+| Both: metadata and product improvement data off | SDK 19 sends screen titles, links and screen layout by default, even when automatic event logging is off |
+
+**Files from Meta:** the four XCFrameworks are unchanged from
+[FacebookSDK_Dynamic.xcframework.zip, v19.1.0](https://github.com/meta/facebook-ios-sdk/releases/tag/v19.1.0) and keep
+Meta's signature. Check with `codesign --verify ios/Frameworks/<name>.xcframework`. Licence:
+[ios/Frameworks/LICENSE](ios/Frameworks/LICENSE). The plugin code is MIT, see [LICENSE](LICENSE).
+
+---
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/15864336/101827170-f5ce3180-3afd-11eb-9a60-5933a15f337b.png" alt="flutter_facebook_auth banner" width="100%"/>
 </p>
