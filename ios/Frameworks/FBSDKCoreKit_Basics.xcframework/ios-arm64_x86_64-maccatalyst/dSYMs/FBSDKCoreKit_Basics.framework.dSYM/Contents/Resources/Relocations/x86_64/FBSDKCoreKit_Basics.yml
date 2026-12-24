@@ -1,0 +1,251 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/data/sandcastle/boxes/trunk-git-facebook-ios-sdk/build/Build/Intermediates.noindex/ArchiveIntermediates/FBSDKCoreKit_Basics-Dynamic/InstallationBuildProductsLocation/@rpath/FBSDKCoreKit_Basics.framework/Versions/A/FBSDKCoreKit_Basics'
+relocations:
+  - { offset: 0x33, size: 0x8, addend: 0x0, symName: _FBSDKCoreKit_BasicsVersionString, symObjAddr: 0x0, symBinAddr: 0x9070, symSize: 0x0 }
+  - { offset: 0x67, size: 0x8, addend: 0x0, symName: _FBSDKCoreKit_BasicsVersionNumber, symObjAddr: 0x48, symBinAddr: 0x90B8, symSize: 0x0 }
+  - { offset: 0xA3, size: 0x8, addend: 0x0, symName: '+[FBSDKBase64 initialize]', symObjAddr: 0x0, symBinAddr: 0xDC8, symSize: 0x69 }
+  - { offset: 0xBC, size: 0x8, addend: 0x0, symName: __decoder, symObjAddr: 0x2298, symBinAddr: 0xED18, symSize: 0x0 }
+  - { offset: 0x110, size: 0x8, addend: 0x0, symName: __encoder, symObjAddr: 0x22A0, symBinAddr: 0xED20, symSize: 0x0 }
+  - { offset: 0x12B, size: 0x8, addend: 0x0, symName: '+[FBSDKBase64 initialize]', symObjAddr: 0x0, symBinAddr: 0xDC8, symSize: 0x69 }
+  - { offset: 0x171, size: 0x8, addend: 0x0, symName: '+[FBSDKBase64 decodeAsData:]', symObjAddr: 0x69, symBinAddr: 0xE31, symSize: 0x19 }
+  - { offset: 0x1C1, size: 0x8, addend: 0x0, symName: '+[FBSDKBase64 decodeAsString:]', symObjAddr: 0x82, symBinAddr: 0xE4A, symSize: 0x19 }
+  - { offset: 0x211, size: 0x8, addend: 0x0, symName: '+[FBSDKBase64 encodeString:]', symObjAddr: 0x9B, symBinAddr: 0xE63, symSize: 0x19 }
+  - { offset: 0x261, size: 0x8, addend: 0x0, symName: '+[FBSDKBase64 base64FromBase64Url:]', symObjAddr: 0xB4, symBinAddr: 0xE7C, symSize: 0x77 }
+  - { offset: 0x2D7, size: 0x8, addend: 0x0, symName: '-[FBSDKBase64 decodeAsData:]', symObjAddr: 0x12B, symBinAddr: 0xEF3, symSize: 0xCA }
+  - { offset: 0x3A8, size: 0x8, addend: 0x0, symName: '-[FBSDKBase64 decodeAsString:]', symObjAddr: 0x1F5, symBinAddr: 0xFBD, symSize: 0x65 }
+  - { offset: 0x42E, size: 0x8, addend: 0x0, symName: '-[FBSDKBase64 encodeString:]', symObjAddr: 0x25A, symBinAddr: 0x1022, symSize: 0x5A }
+  - { offset: 0x58B, size: 0x8, addend: 0x0, symName: '+[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_dataWithContentsOfFile:]', symObjAddr: 0x0, symBinAddr: 0x107C, symSize: 0x51 }
+  - { offset: 0x641, size: 0x8, addend: 0x0, symName: _g_anonymousIDLock, symObjAddr: 0xF9A0, symBinAddr: 0xED28, symSize: 0x0 }
+  - { offset: 0x688, size: 0x8, addend: 0x0, symName: _g_anonymousIDCreatedThisLaunch, symObjAddr: 0xF9A4, symBinAddr: 0xED2C, symSize: 0x0 }
+  - { offset: 0x6B6, size: 0x8, addend: 0x0, symName: _g_isTrackingEarlyAnonymousIDReads, symObjAddr: 0xF9A5, symBinAddr: 0xED2D, symSize: 0x0 }
+  - { offset: 0x6EC, size: 0x8, addend: 0x0, symName: _g_isReadingAnonymousIDInternally, symObjAddr: 0x3A70, symBinAddr: 0xECF8, symSize: 0x0 }
+  - { offset: 0xB69, size: 0x8, addend: 0x0, symName: '+[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_dataWithContentsOfFile:]', symObjAddr: 0x0, symBinAddr: 0x107C, symSize: 0x51 }
+  - { offset: 0xBE9, size: 0x8, addend: 0x0, symName: _FBSDKNoteFileRead, symObjAddr: 0x51, symBinAddr: 0x10CD, symSize: 0xB1 }
+  - { offset: 0xC8A, size: 0x8, addend: 0x0, symName: '+[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_dataWithContentsOfFile:options:error:]', symObjAddr: 0x102, symBinAddr: 0x117E, symSize: 0x65 }
+  - { offset: 0xD28, size: 0x8, addend: 0x0, symName: '+[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_dataWithContentsOfURL:]', symObjAddr: 0x167, symBinAddr: 0x11E3, symSize: 0x51 }
+  - { offset: 0xDA8, size: 0x8, addend: 0x0, symName: _FBSDKNoteFileURLRead, symObjAddr: 0x1B8, symBinAddr: 0x1234, symSize: 0x82 }
+  - { offset: 0xE3B, size: 0x8, addend: 0x0, symName: '+[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_dataWithContentsOfURL:options:error:]', symObjAddr: 0x23A, symBinAddr: 0x12B6, symSize: 0x65 }
+  - { offset: 0xED9, size: 0x8, addend: 0x0, symName: '-[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_initWithContentsOfFile:]', symObjAddr: 0x29F, symBinAddr: 0x131B, symSize: 0x45 }
+  - { offset: 0xF66, size: 0x8, addend: 0x0, symName: '-[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_initWithContentsOfFile:options:error:]', symObjAddr: 0x2E4, symBinAddr: 0x1360, symSize: 0x59 }
+  - { offset: 0x101D, size: 0x8, addend: 0x0, symName: '-[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_initWithContentsOfURL:]', symObjAddr: 0x33D, symBinAddr: 0x13B9, symSize: 0x45 }
+  - { offset: 0x10AA, size: 0x8, addend: 0x0, symName: '-[NSData(FBSDKEarlyAnonymousIDReads) fbsdk_initWithContentsOfURL:options:error:]', symObjAddr: 0x382, symBinAddr: 0x13FE, symSize: 0x59 }
+  - { offset: 0x1161, size: 0x8, addend: 0x0, symName: '+[NSString(FBSDKEarlyAnonymousIDReads) fbsdk_stringWithContentsOfFile:encoding:error:]', symObjAddr: 0x3DB, symBinAddr: 0x1457, symSize: 0x65 }
+  - { offset: 0x11FF, size: 0x8, addend: 0x0, symName: '-[NSString(FBSDKEarlyAnonymousIDReads) fbsdk_initWithContentsOfFile:encoding:error:]', symObjAddr: 0x440, symBinAddr: 0x14BC, symSize: 0x59 }
+  - { offset: 0x12B6, size: 0x8, addend: 0x0, symName: '-[NSFileManager(FBSDKEarlyAnonymousIDReads) fbsdk_contentsAtPath:]', symObjAddr: 0x499, symBinAddr: 0x1515, symSize: 0x51 }
+  - { offset: 0x1336, size: 0x8, addend: 0x0, symName: _fb_dispatch_on_main_thread, symObjAddr: 0x4EA, symBinAddr: 0x1566, symSize: 0x52 }
+  - { offset: 0x143A, size: 0x8, addend: 0x0, symName: _fb_dispatch_on_default_thread, symObjAddr: 0x53C, symBinAddr: 0x15B8, symSize: 0x40 }
+  - { offset: 0x14BA, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility JSONStringForObject:error:invalidObjectHandler:]', symObjAddr: 0x57C, symBinAddr: 0x15F8, symSize: 0x1AC }
+  - { offset: 0x163D, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility dictionary:setJSONStringForObject:forKey:error:]', symObjAddr: 0x728, symBinAddr: 0x17A4, symSize: 0xBE }
+  - { offset: 0x174A, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility _convertObjectToJSONObject:invalidObjectHandler:stop:]', symObjAddr: 0x7E6, symBinAddr: 0x1862, symSize: 0x449 }
+  - { offset: 0x1974, size: 0x8, addend: 0x0, symName: '___74+[FBSDKBasicUtility _convertObjectToJSONObject:invalidObjectHandler:stop:]_block_invoke', symObjAddr: 0xC2F, symBinAddr: 0x1CAB, symSize: 0xF0 }
+  - { offset: 0x1A9B, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40b48r, symObjAddr: 0xD1F, symBinAddr: 0x1D9B, symSize: 0x42 }
+  - { offset: 0x1ACC, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48r, symObjAddr: 0xD61, symBinAddr: 0x1DDD, symSize: 0x33 }
+  - { offset: 0x1AFF, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility objectForJSONString:error:]', symObjAddr: 0xD94, symBinAddr: 0x1E10, symSize: 0xB0 }
+  - { offset: 0x1BA5, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility queryStringWithDictionary:error:invalidObjectHandler:]', symObjAddr: 0xE44, symBinAddr: 0x1EC0, symSize: 0x461 }
+  - { offset: 0x1E52, size: 0x8, addend: 0x0, symName: '___74+[FBSDKBasicUtility queryStringWithDictionary:error:invalidObjectHandler:]_block_invoke', symObjAddr: 0x12A5, symBinAddr: 0x2321, symSize: 0x40 }
+  - { offset: 0x1EBE, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility convertRequestValue:]', symObjAddr: 0x12E5, symBinAddr: 0x2361, symSize: 0x88 }
+  - { offset: 0x1F2F, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility URLEncode:]', symObjAddr: 0x136D, symBinAddr: 0x23E9, symSize: 0x26 }
+  - { offset: 0x1FD9, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility dictionaryWithQueryString:]', symObjAddr: 0x1393, symBinAddr: 0x240F, symSize: 0x32B }
+  - { offset: 0x21A4, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility URLDecode:]', symObjAddr: 0x16BE, symBinAddr: 0x273A, symSize: 0x66 }
+  - { offset: 0x220D, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility gzip:]', symObjAddr: 0x1724, symBinAddr: 0x27A0, symSize: 0x1E5 }
+  - { offset: 0x2550, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility load]', symObjAddr: 0x1909, symBinAddr: 0x2985, symSize: 0x3E }
+  - { offset: 0x2597, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility anonymousID]', symObjAddr: 0x1947, symBinAddr: 0x29C3, symSize: 0xAD }
+  - { offset: 0x2653, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility persistNewAnonymousIDIfNeeded]', symObjAddr: 0x19F4, symBinAddr: 0x2A70, symSize: 0x9D }
+  - { offset: 0x26D8, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility markLegacyAnonymousIDWritePoint]', symObjAddr: 0x1A91, symBinAddr: 0x2B0D, symSize: 0xD }
+  - { offset: 0x2705, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility anonymousIDWasReadEarly]', symObjAddr: 0x1A9E, symBinAddr: 0x2B1A, symSize: 0x53 }
+  - { offset: 0x278A, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility startTrackingEarlyAnonymousIDReadsIfCreatedThisLaunch]', symObjAddr: 0x1AF1, symBinAddr: 0x2B6D, symSize: 0x48 }
+  - { offset: 0x2816, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility startTrackingEarlyAnonymousIDReadsIfCreatedThisLaunch].cold.1', symObjAddr: 0x23CF, symBinAddr: 0x8382, symSize: 0x18 }
+  - { offset: 0x2858, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility recordEarlyAnonymousIDRead]', symObjAddr: 0x1B39, symBinAddr: 0x2BB5, symSize: 0xBE }
+  - { offset: 0x290A, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility generateAnonymousID]', symObjAddr: 0x1BF7, symBinAddr: 0x2C73, symSize: 0x94 }
+  - { offset: 0x2980, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility anonymousIDFileExists]', symObjAddr: 0x1C8B, symBinAddr: 0x2D07, symSize: 0x85 }
+  - { offset: 0x2A11, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility retrievePersistedAnonymousID]', symObjAddr: 0x1D10, symBinAddr: 0x2D8C, symSize: 0x57 }
+  - { offset: 0x2A7C, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility readPersistedAnonymousID]', symObjAddr: 0x1D67, symBinAddr: 0x2DE3, symSize: 0xE4 }
+  - { offset: 0x2B6F, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility persistenceFilePath:]', symObjAddr: 0x1E4B, symBinAddr: 0x2EC7, symSize: 0xA2 }
+  - { offset: 0x2C9E, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility persistAnonymousID:]', symObjAddr: 0x1EED, symBinAddr: 0x2F69, symSize: 0x120 }
+  - { offset: 0x2D9F, size: 0x8, addend: 0x0, symName: '+[FBSDKBasicUtility SHA256Hash:]', symObjAddr: 0x200D, symBinAddr: 0x3089, symSize: 0x18A }
+  - { offset: 0x2F15, size: 0x8, addend: 0x0, symName: ___FBSDKInstallEarlyAnonymousIDReadHooks_block_invoke, symObjAddr: 0x2197, symBinAddr: 0x3213, symSize: 0x171 }
+  - { offset: 0x3045, size: 0x8, addend: 0x0, symName: _FBSDKSwizzleMethod, symObjAddr: 0x2308, symBinAddr: 0x3384, symSize: 0xC7 }
+  - { offset: 0x374B, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler initWithFileManager:bundle:fileDataExtractor:]', symObjAddr: 0x0, symBinAddr: 0x344B, symSize: 0x1E6 }
+  - { offset: 0x3764, size: 0x8, addend: 0x0, symName: _FBLink_NSData_FileDataExtracting, symObjAddr: 0x2770, symBinAddr: 0xC0B0, symSize: 0x0 }
+  - { offset: 0x3784, size: 0x8, addend: 0x0, symName: _FBLink_NSFileManager_FileManaging, symObjAddr: 0x2778, symBinAddr: 0xC0B8, symSize: 0x0 }
+  - { offset: 0x3799, size: 0x8, addend: 0x0, symName: _FBLink_NSBundle_InfoDictionaryProviding, symObjAddr: 0x2780, symBinAddr: 0xC0C0, symSize: 0x0 }
+  - { offset: 0x37AE, size: 0x8, addend: 0x0, symName: _mappingTableIdentifier, symObjAddr: 0xDEA0, symBinAddr: 0xED38, symSize: 0x0 }
+  - { offset: 0x3821, size: 0x8, addend: 0x0, symName: _kFBSDKAppVersion, symObjAddr: 0x2788, symBinAddr: 0xC0C8, symSize: 0x0 }
+  - { offset: 0x383B, size: 0x8, addend: 0x0, symName: _kFBSDKCallstack, symObjAddr: 0x2790, symBinAddr: 0xC0D0, symSize: 0x0 }
+  - { offset: 0x3850, size: 0x8, addend: 0x0, symName: _kFBSDKCrashReason, symObjAddr: 0x2798, symBinAddr: 0xC0D8, symSize: 0x0 }
+  - { offset: 0x3865, size: 0x8, addend: 0x0, symName: _kFBSDKCrashTimestamp, symObjAddr: 0x27A0, symBinAddr: 0xC0E0, symSize: 0x0 }
+  - { offset: 0x387A, size: 0x8, addend: 0x0, symName: _kFBSDKDeviceModel, symObjAddr: 0x27A8, symBinAddr: 0xC0E8, symSize: 0x0 }
+  - { offset: 0x388F, size: 0x8, addend: 0x0, symName: _kFBSDKDeviceOSVersion, symObjAddr: 0x27B0, symBinAddr: 0xC0F0, symSize: 0x0 }
+  - { offset: 0x38A4, size: 0x8, addend: 0x0, symName: _kFBSDKMapingTable, symObjAddr: 0x27B8, symBinAddr: 0xC0F8, symSize: 0x0 }
+  - { offset: 0x38B9, size: 0x8, addend: 0x0, symName: _kFBSDKMappingTableIdentifier, symObjAddr: 0x27C0, symBinAddr: 0xC100, symSize: 0x0 }
+  - { offset: 0x38C2, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler shared]', symObjAddr: 0x1E6, symBinAddr: 0x3631, symSize: 0x63 }
+  - { offset: 0x38EB, size: 0x8, addend: 0x0, symName: _shared.nonce, symObjAddr: 0xDEB0, symBinAddr: 0xED48, symSize: 0x0 }
+  - { offset: 0x3900, size: 0x8, addend: 0x0, symName: _shared.instance, symObjAddr: 0xDEB8, symBinAddr: 0xED50, symSize: 0x0 }
+  - { offset: 0x3991, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler addObserver:]', symObjAddr: 0x41A, symBinAddr: 0x3865, symSize: 0x1F2 }
+  - { offset: 0x39B6, size: 0x8, addend: 0x0, symName: '_addObserver:.onceToken', symObjAddr: 0xDEC0, symBinAddr: 0xED58, symSize: 0x0 }
+  - { offset: 0x3B48, size: 0x8, addend: 0x0, symName: _directoryPath, symObjAddr: 0xDEA8, symBinAddr: 0xED40, symSize: 0x0 }
+  - { offset: 0x3B5D, size: 0x8, addend: 0x0, symName: _previousExceptionHandler, symObjAddr: 0xDEC8, symBinAddr: 0xED60, symSize: 0x0 }
+  - { offset: 0x3EED, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler initWithFileManager:bundle:fileDataExtractor:]', symObjAddr: 0x0, symBinAddr: 0x344B, symSize: 0x1E6 }
+  - { offset: 0x416B, size: 0x8, addend: 0x0, symName: '___27+[FBSDKCrashHandler shared]_block_invoke', symObjAddr: 0x249, symBinAddr: 0x3694, symSize: 0xA6 }
+  - { offset: 0x4203, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler getFBSDKVersion]', symObjAddr: 0x2EF, symBinAddr: 0x373A, symSize: 0xD }
+  - { offset: 0x4233, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler disable]', symObjAddr: 0x2FC, symBinAddr: 0x3747, symSize: 0x44 }
+  - { offset: 0x4280, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler disable]', symObjAddr: 0x340, symBinAddr: 0x378B, symSize: 0x6D }
+  - { offset: 0x4301, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler addObserver:]', symObjAddr: 0x3AD, symBinAddr: 0x37F8, symSize: 0x6D }
+  - { offset: 0x43D8, size: 0x8, addend: 0x0, symName: '___33-[FBSDKCrashHandler addObserver:]_block_invoke', symObjAddr: 0x60C, symBinAddr: 0x3A57, symSize: 0x7A }
+  - { offset: 0x4452, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s, symObjAddr: 0x686, symBinAddr: 0x3AD1, symSize: 0xF }
+  - { offset: 0x4481, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s, symObjAddr: 0x695, symBinAddr: 0x3AE0, symSize: 0xF }
+  - { offset: 0x44A9, size: 0x8, addend: 0x0, symName: '___33-[FBSDKCrashHandler addObserver:]_block_invoke.73', symObjAddr: 0x6A4, symBinAddr: 0x3AEF, symSize: 0x1D }
+  - { offset: 0x44FF, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s, symObjAddr: 0x6C1, symBinAddr: 0x3B0C, symSize: 0x25 }
+  - { offset: 0x453B, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s, symObjAddr: 0x6E6, symBinAddr: 0x3B31, symSize: 0x25 }
+  - { offset: 0x456E, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler removeObserver:]', symObjAddr: 0x70B, symBinAddr: 0x3B56, symSize: 0x6D }
+  - { offset: 0x45F6, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler removeObserver:]', symObjAddr: 0x778, symBinAddr: 0x3BC3, symSize: 0x15F }
+  - { offset: 0x471E, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler clearCrashReportFiles]', symObjAddr: 0x8D7, symBinAddr: 0x3D22, symSize: 0x44 }
+  - { offset: 0x476B, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler clearCrashReportFiles]', symObjAddr: 0x91B, symBinAddr: 0x3D66, symSize: 0x1F9 }
+  - { offset: 0x48F9, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _installExceptionsHandler]', symObjAddr: 0xB14, symBinAddr: 0x3F5F, symSize: 0x2B }
+  - { offset: 0x4966, size: 0x8, addend: 0x0, symName: _FBSDKExceptionHandler, symObjAddr: 0xB3F, symBinAddr: 0x3F8A, symSize: 0x73 }
+  - { offset: 0x49EA, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _uninstallExceptionsHandler]', symObjAddr: 0xBB2, symBinAddr: 0x3FFD, symSize: 0x1D }
+  - { offset: 0x4A23, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler saveException:]', symObjAddr: 0xBCF, symBinAddr: 0x401A, symSize: 0x19E }
+  - { offset: 0x4B59, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _getProcessedCrashLogs]', symObjAddr: 0xD6D, symBinAddr: 0x41B8, symSize: 0x38E }
+  - { offset: 0x4D98, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _loadCrashLogs]', symObjAddr: 0x10FB, symBinAddr: 0x4546, symSize: 0x204 }
+  - { offset: 0x4F6E, size: 0x8, addend: 0x0, symName: '___35-[FBSDKCrashHandler _loadCrashLogs]_block_invoke', symObjAddr: 0x12FF, symBinAddr: 0x474A, symSize: 0x18 }
+  - { offset: 0x4FCF, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _loadCrashLog:]', symObjAddr: 0x1317, symBinAddr: 0x4762, symSize: 0xA2 }
+  - { offset: 0x5079, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _getCrashLogFileNames:]', symObjAddr: 0x13B9, symBinAddr: 0x4804, symSize: 0x1F0 }
+  - { offset: 0x5186, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _saveCrashLog:]', symObjAddr: 0x15A9, symBinAddr: 0x49F4, symSize: 0x341 }
+  - { offset: 0x54D6, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _sendCrashLogs]', symObjAddr: 0x18EA, symBinAddr: 0x4D35, symSize: 0x1D8 }
+  - { offset: 0x55E0, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _filterCrashLogs:processedCrashLogs:]', symObjAddr: 0x1AC2, symBinAddr: 0x4F0D, symSize: 0xA0 }
+  - { offset: 0x56A2, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _filterCrashLogs:processedCrashLogs:]', symObjAddr: 0x1B62, symBinAddr: 0x4FAD, symSize: 0x22F }
+  - { offset: 0x5824, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _callstack:containsPrefix:]', symObjAddr: 0x1D91, symBinAddr: 0x51DC, symSize: 0x95 }
+  - { offset: 0x58F3, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _callstack:containsPrefix:]', symObjAddr: 0x1E26, symBinAddr: 0x5271, symSize: 0x188 }
+  - { offset: 0x5A0C, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _generateMethodMapping:]', symObjAddr: 0x1FAE, symBinAddr: 0x53F9, symSize: 0x6D }
+  - { offset: 0x5A96, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _generateMethodMapping:]', symObjAddr: 0x201B, symBinAddr: 0x5466, symSize: 0x1A4 }
+  - { offset: 0x5C1F, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _loadLibData:]', symObjAddr: 0x21BF, symBinAddr: 0x560A, symSize: 0x7E }
+  - { offset: 0x5CAD, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _loadLibData:]', symObjAddr: 0x223D, symBinAddr: 0x5688, symSize: 0xDF }
+  - { offset: 0x5D7E, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _getPathToCrashFile:]', symObjAddr: 0x231C, symBinAddr: 0x5767, symSize: 0x7E }
+  - { offset: 0x5E0C, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _getPathToCrashFile:]', symObjAddr: 0x239A, symBinAddr: 0x57E5, symSize: 0x76 }
+  - { offset: 0x5E75, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _getPathToLibDataFile:]', symObjAddr: 0x2410, symBinAddr: 0x585B, symSize: 0x7E }
+  - { offset: 0x5F03, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _getPathToLibDataFile:]', symObjAddr: 0x248E, symBinAddr: 0x58D9, symSize: 0x76 }
+  - { offset: 0x5F6C, size: 0x8, addend: 0x0, symName: '+[FBSDKCrashHandler _isSafeToGenerateMapping]', symObjAddr: 0x2504, symBinAddr: 0x594F, symSize: 0x4C }
+  - { offset: 0x5FC5, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler _isSafeToGenerateMapping]', symObjAddr: 0x2550, symBinAddr: 0x599B, symSize: 0xDB }
+  - { offset: 0x6090, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler isTurnedOn]', symObjAddr: 0x262B, symBinAddr: 0x5A76, symSize: 0xA }
+  - { offset: 0x60C2, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler setIsTurnedOn:]', symObjAddr: 0x2635, symBinAddr: 0x5A80, symSize: 0x9 }
+  - { offset: 0x60FB, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler fileManager]', symObjAddr: 0x263E, symBinAddr: 0x5A89, symSize: 0xA }
+  - { offset: 0x612D, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler setFileManager:]', symObjAddr: 0x2648, symBinAddr: 0x5A93, symSize: 0x11 }
+  - { offset: 0x616A, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler dataExtractor]', symObjAddr: 0x2659, symBinAddr: 0x5AA4, symSize: 0xA }
+  - { offset: 0x619C, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler setDataExtractor:]', symObjAddr: 0x2663, symBinAddr: 0x5AAE, symSize: 0x11 }
+  - { offset: 0x61D9, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler bundle]', symObjAddr: 0x2674, symBinAddr: 0x5ABF, symSize: 0xA }
+  - { offset: 0x620B, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler setBundle:]', symObjAddr: 0x267E, symBinAddr: 0x5AC9, symSize: 0x11 }
+  - { offset: 0x6248, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler observers]', symObjAddr: 0x268F, symBinAddr: 0x5ADA, symSize: 0xA }
+  - { offset: 0x627A, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler setObservers:]', symObjAddr: 0x2699, symBinAddr: 0x5AE4, symSize: 0x11 }
+  - { offset: 0x62B7, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler processedCrashLogs]', symObjAddr: 0x26AA, symBinAddr: 0x5AF5, symSize: 0xA }
+  - { offset: 0x62E9, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler setProcessedCrashLogs:]', symObjAddr: 0x26B4, symBinAddr: 0x5AFF, symSize: 0x11 }
+  - { offset: 0x6326, size: 0x8, addend: 0x0, symName: '-[FBSDKCrashHandler .cxx_destruct]', symObjAddr: 0x26C5, symBinAddr: 0x5B10, symSize: 0x49 }
+  - { offset: 0x670D, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer initialize]', symObjAddr: 0x0, symBinAddr: 0x5B59, symSize: 0x35 }
+  - { offset: 0x6726, size: 0x8, addend: 0x0, symName: __methodMapping, symObjAddr: 0x6A08, symBinAddr: 0xED68, symSize: 0x0 }
+  - { offset: 0x67D1, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer initialize]', symObjAddr: 0x0, symBinAddr: 0x5B59, symSize: 0x35 }
+  - { offset: 0x6813, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer getMethodsTable:frameworks:]', symObjAddr: 0x35, symBinAddr: 0x5B8E, symSize: 0x239 }
+  - { offset: 0x6A29, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer symbolicateCallstack:methodMapping:]', symObjAddr: 0x26E, symBinAddr: 0x5DC7, symSize: 0x4F2 }
+  - { offset: 0x6DD2, size: 0x8, addend: 0x0, symName: '___55+[FBSDKLibAnalyzer symbolicateCallstack:methodMapping:]_block_invoke', symObjAddr: 0x760, symBinAddr: 0x62B9, symSize: 0x15 }
+  - { offset: 0x6E31, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer _getClassNames:frameworks:]', symObjAddr: 0x775, symBinAddr: 0x62CE, symSize: 0x35B }
+  - { offset: 0x710F, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer _getClassesFrom:prefixes:]', symObjAddr: 0xAD0, symBinAddr: 0x6629, symSize: 0x31E }
+  - { offset: 0x7332, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer _addClass:isClassMethod:]', symObjAddr: 0xDEE, symBinAddr: 0x6947, symSize: 0x1DF }
+  - { offset: 0x75BA, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer _getAddress:]', symObjAddr: 0xFCD, symBinAddr: 0x6B26, symSize: 0x1C6 }
+  - { offset: 0x76D0, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer _getOffset:secondString:]', symObjAddr: 0x1193, symBinAddr: 0x6CEC, symSize: 0xFA }
+  - { offset: 0x77EE, size: 0x8, addend: 0x0, symName: '+[FBSDKLibAnalyzer _searchMethod:sortedAllAddress:]', symObjAddr: 0x128D, symBinAddr: 0x6DE6, symSize: 0x1D8 }
+  - { offset: 0x79CF, size: 0x8, addend: 0x0, symName: '___51+[FBSDKLibAnalyzer _searchMethod:sortedAllAddress:]_block_invoke', symObjAddr: 0x1465, symBinAddr: 0x6FBE, symSize: 0x15 }
+  - { offset: 0x7D3F, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility arrayValue:]', symObjAddr: 0x0, symBinAddr: 0x6FD3, symSize: 0x6D }
+  - { offset: 0x8110, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility arrayValue:]', symObjAddr: 0x0, symBinAddr: 0x6FD3, symSize: 0x6D }
+  - { offset: 0x817B, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility array:objectAtIndex:]', symObjAddr: 0x6D, symBinAddr: 0x7040, symSize: 0x9D }
+  - { offset: 0x822C, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility array:addObject:]', symObjAddr: 0x10A, symBinAddr: 0x70DD, symSize: 0x78 }
+  - { offset: 0x82D0, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility boolValue:]', symObjAddr: 0x182, symBinAddr: 0x7155, symSize: 0x9E }
+  - { offset: 0x8360, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility dictionaryValue:]', symObjAddr: 0x220, symBinAddr: 0x71F3, symSize: 0x6D }
+  - { offset: 0x83CB, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility dictionary:objectForKey:ofType:]', symObjAddr: 0x28D, symBinAddr: 0x7260, symSize: 0xB1 }
+  - { offset: 0x84AC, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility dictionary:setObject:forKey:]', symObjAddr: 0x33E, symBinAddr: 0x7311, symSize: 0x2F }
+  - { offset: 0x850E, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility dictionary:enumerateKeysAndObjectsUsingBlock:]', symObjAddr: 0x36D, symBinAddr: 0x7340, symSize: 0x71 }
+  - { offset: 0x85BE, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility numberValue:]', symObjAddr: 0x3DE, symBinAddr: 0x73B1, symSize: 0x64 }
+  - { offset: 0x8631, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility integerValue:]', symObjAddr: 0x442, symBinAddr: 0x7415, symSize: 0x72 }
+  - { offset: 0x86A7, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility doubleValue:]', symObjAddr: 0x4B4, symBinAddr: 0x7487, symSize: 0x77 }
+  - { offset: 0x871D, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility stringValueOrNil:]', symObjAddr: 0x52B, symBinAddr: 0x74FE, symSize: 0x64 }
+  - { offset: 0x8790, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility objectValue:]', symObjAddr: 0x58F, symBinAddr: 0x7562, symSize: 0x4E }
+  - { offset: 0x87F4, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility coercedToStringValue:]', symObjAddr: 0x5DD, symBinAddr: 0x75B0, symSize: 0xAD }
+  - { offset: 0x8875, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility timeIntervalValue:]', symObjAddr: 0x68A, symBinAddr: 0x765D, symSize: 0x77 }
+  - { offset: 0x88EB, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility unsignedIntegerValue:]', symObjAddr: 0x701, symBinAddr: 0x76D4, symSize: 0x8B }
+  - { offset: 0x899E, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility coercedToURLValue:]', symObjAddr: 0x78C, symBinAddr: 0x775F, symSize: 0x90 }
+  - { offset: 0x8A1F, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility dataWithJSONObject:options:error:]', symObjAddr: 0x81C, symBinAddr: 0x77EF, symSize: 0xD2 }
+  - { offset: 0x8B1F, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility JSONObjectWithData:options:error:]', symObjAddr: 0x8EE, symBinAddr: 0x78C1, symSize: 0xF1 }
+  - { offset: 0x8C08, size: 0x8, addend: 0x0, symName: '+[FBSDKTypeUtility _objectValue:ofClass:]', symObjAddr: 0x9DF, symBinAddr: 0x79B2, symSize: 0x42 }
+  - { offset: 0x8F32, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession initWithDelegate:delegateQueue:]', symObjAddr: 0x0, symBinAddr: 0x79F4, symSize: 0x9E }
+  - { offset: 0x8F4B, size: 0x8, addend: 0x0, symName: _FBLink_NSURLSessionTask_NetworkTask, symObjAddr: 0x4E8, symBinAddr: 0xC208, symSize: 0x0 }
+  - { offset: 0x8F6B, size: 0x8, addend: 0x0, symName: _FBLink_NSURLSession_URLSessionProviding, symObjAddr: 0x4F0, symBinAddr: 0xC210, symSize: 0x0 }
+  - { offset: 0x9BBA, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession initWithDelegate:delegateQueue:]', symObjAddr: 0x0, symBinAddr: 0x79F4, symSize: 0x9E }
+  - { offset: 0x9C85, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession executeURLRequest:completionHandler:]', symObjAddr: 0x9E, symBinAddr: 0x7A92, symSize: 0x146 }
+  - { offset: 0x9DFE, size: 0x8, addend: 0x0, symName: '___55-[FBSDKURLSession executeURLRequest:completionHandler:]_block_invoke', symObjAddr: 0x1E4, symBinAddr: 0x7BD8, symSize: 0x8E }
+  - { offset: 0x9EC7, size: 0x8, addend: 0x0, symName: ___copy_helper_block_e8_32s40s48b, symObjAddr: 0x272, symBinAddr: 0x7C66, symSize: 0x44 }
+  - { offset: 0x9F03, size: 0x8, addend: 0x0, symName: ___destroy_helper_block_e8_32s40s48s, symObjAddr: 0x2B6, symBinAddr: 0x7CAA, symSize: 0x2C }
+  - { offset: 0x9F41, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession updateSessionWithBlock:]', symObjAddr: 0x2E2, symBinAddr: 0x7CD6, symSize: 0xDB }
+  - { offset: 0xA020, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession invalidateAndCancel]', symObjAddr: 0x3BD, symBinAddr: 0x7DB1, symSize: 0x5A }
+  - { offset: 0xA089, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession valid]', symObjAddr: 0x417, symBinAddr: 0x7E0B, symSize: 0x35 }
+  - { offset: 0xA0D3, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession session]', symObjAddr: 0x44C, symBinAddr: 0x7E40, symSize: 0x14 }
+  - { offset: 0xA107, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession setSession:]', symObjAddr: 0x460, symBinAddr: 0x7E54, symSize: 0xF }
+  - { offset: 0xA142, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession delegate]', symObjAddr: 0x46F, symBinAddr: 0x7E63, symSize: 0x16 }
+  - { offset: 0xA176, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession setDelegate:]', symObjAddr: 0x485, symBinAddr: 0x7E79, symSize: 0x11 }
+  - { offset: 0xA1B3, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession delegateQueue]', symObjAddr: 0x496, symBinAddr: 0x7E8A, symSize: 0xA }
+  - { offset: 0xA1E5, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession setDelegateQueue:]', symObjAddr: 0x4A0, symBinAddr: 0x7E94, symSize: 0x11 }
+  - { offset: 0xA222, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSession .cxx_destruct]', symObjAddr: 0x4B1, symBinAddr: 0x7EA5, symSize: 0x31 }
+  - { offset: 0xA6CF, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask init]', symObjAddr: 0x0, symBinAddr: 0x7ED6, symSize: 0x66 }
+  - { offset: 0xADEA, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask init]', symObjAddr: 0x0, symBinAddr: 0x7ED6, symSize: 0x66 }
+  - { offset: 0xAE34, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask initWithRequest:fromSession:completionHandler:]', symObjAddr: 0x66, symBinAddr: 0x7F3C, symSize: 0x122 }
+  - { offset: 0xAF7F, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask state]', symObjAddr: 0x188, symBinAddr: 0x805E, symSize: 0x44 }
+  - { offset: 0xAFDB, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask start]', symObjAddr: 0x1CC, symBinAddr: 0x80A2, symSize: 0x3D }
+  - { offset: 0xB02C, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask cancel]', symObjAddr: 0x209, symBinAddr: 0x80DF, symSize: 0x5A }
+  - { offset: 0xB095, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask task]', symObjAddr: 0x263, symBinAddr: 0x8139, symSize: 0xA }
+  - { offset: 0xB0C7, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask setTask:]', symObjAddr: 0x26D, symBinAddr: 0x8143, symSize: 0x11 }
+  - { offset: 0xB104, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask requestStartDate]', symObjAddr: 0x27E, symBinAddr: 0x8154, symSize: 0xA }
+  - { offset: 0xB136, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask handler]', symObjAddr: 0x288, symBinAddr: 0x815E, symSize: 0xA }
+  - { offset: 0xB168, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask setHandler:]', symObjAddr: 0x292, symBinAddr: 0x8168, symSize: 0xF }
+  - { offset: 0xB1A3, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask requestStartTime]', symObjAddr: 0x2A1, symBinAddr: 0x8177, symSize: 0xA }
+  - { offset: 0xB1D5, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask setRequestStartTime:]', symObjAddr: 0x2AB, symBinAddr: 0x8181, symSize: 0xA }
+  - { offset: 0xB20E, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask loggerSerialNumber]', symObjAddr: 0x2B5, symBinAddr: 0x818B, symSize: 0xA }
+  - { offset: 0xB240, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask setLoggerSerialNumber:]', symObjAddr: 0x2BF, symBinAddr: 0x8195, symSize: 0xA }
+  - { offset: 0xB279, size: 0x8, addend: 0x0, symName: '-[FBSDKURLSessionTask .cxx_destruct]', symObjAddr: 0x2C9, symBinAddr: 0x819F, symSize: 0x33 }
+  - { offset: 0xB435, size: 0x8, addend: 0x0, symName: '-[NSBundle(InfoDictionaryProviding) fb_infoDictionary]', symObjAddr: 0x0, symBinAddr: 0x81D2, symSize: 0x12 }
+  - { offset: 0xB454, size: 0x8, addend: 0x0, symName: _FBLinkable_NSBundle_InfoDictionaryProviding, symObjAddr: 0x38, symBinAddr: 0xE9C0, symSize: 0x0 }
+  - { offset: 0xB464, size: 0x8, addend: 0x0, symName: '-[NSBundle(InfoDictionaryProviding) fb_infoDictionary]', symObjAddr: 0x0, symBinAddr: 0x81D2, symSize: 0x12 }
+  - { offset: 0xB4A9, size: 0x8, addend: 0x0, symName: '-[NSBundle(InfoDictionaryProviding) fb_bundleIdentifier]', symObjAddr: 0x12, symBinAddr: 0x81E4, symSize: 0x12 }
+  - { offset: 0xB4EE, size: 0x8, addend: 0x0, symName: '-[NSBundle(InfoDictionaryProviding) fb_objectForInfoDictionaryKey:]', symObjAddr: 0x24, symBinAddr: 0x81F6, symSize: 0x12 }
+  - { offset: 0xBAEC, size: 0x8, addend: 0x0, symName: '+[NSData(FileDataExtracting) fb_dataWithContentsOfFile:options:error:]', symObjAddr: 0x0, symBinAddr: 0x8208, symSize: 0x12 }
+  - { offset: 0xBB0B, size: 0x8, addend: 0x0, symName: _FBLinkable_NSData_FileDataExtracting, symObjAddr: 0x18, symBinAddr: 0xEA28, symSize: 0x0 }
+  - { offset: 0xBB5F, size: 0x8, addend: 0x0, symName: '+[NSData(FileDataExtracting) fb_dataWithContentsOfFile:options:error:]', symObjAddr: 0x0, symBinAddr: 0x8208, symSize: 0x12 }
+  - { offset: 0xBDDD, size: 0x8, addend: 0x0, symName: '-[NSFileManager(FileManaging) fb_createDirectoryAtPath:withIntermediateDirectories:attributes:error:]', symObjAddr: 0x0, symBinAddr: 0x821A, symSize: 0x12 }
+  - { offset: 0xBDF6, size: 0x8, addend: 0x0, symName: _FBLinkable_NSFileManager_FileManaging, symObjAddr: 0x48, symBinAddr: 0xEA90, symSize: 0x0 }
+  - { offset: 0xBE06, size: 0x8, addend: 0x0, symName: '-[NSFileManager(FileManaging) fb_createDirectoryAtPath:withIntermediateDirectories:attributes:error:]', symObjAddr: 0x0, symBinAddr: 0x821A, symSize: 0x12 }
+  - { offset: 0xBE9B, size: 0x8, addend: 0x0, symName: '-[NSFileManager(FileManaging) fb_fileExistsAtPath:]', symObjAddr: 0x12, symBinAddr: 0x822C, symSize: 0x12 }
+  - { offset: 0xBEF4, size: 0x8, addend: 0x0, symName: '-[NSFileManager(FileManaging) fb_removeItemAtPath:error:]', symObjAddr: 0x24, symBinAddr: 0x823E, symSize: 0x12 }
+  - { offset: 0xBF61, size: 0x8, addend: 0x0, symName: '-[NSFileManager(FileManaging) fb_contentsOfDirectoryAtPath:error:]', symObjAddr: 0x36, symBinAddr: 0x8250, symSize: 0x12 }
+  - { offset: 0xC201, size: 0x8, addend: 0x0, symName: '-[NSNotificationCenter(NotificationDelivering) fb_addObserver:selector:name:object:]', symObjAddr: 0x0, symBinAddr: 0x8262, symSize: 0x12 }
+  - { offset: 0xC21A, size: 0x8, addend: 0x0, symName: _FBLink_NSNotificationCenter_NotificationDelivering, symObjAddr: 0xA0, symBinAddr: 0xC248, symSize: 0x0 }
+  - { offset: 0xC23A, size: 0x8, addend: 0x0, symName: _FBLinkable_NSNotificationCenter_NotificationDelivering, symObjAddr: 0x38, symBinAddr: 0xEAF8, symSize: 0x0 }
+  - { offset: 0xC289, size: 0x8, addend: 0x0, symName: '-[NSNotificationCenter(NotificationDelivering) fb_addObserver:selector:name:object:]', symObjAddr: 0x0, symBinAddr: 0x8262, symSize: 0x12 }
+  - { offset: 0xC31A, size: 0x8, addend: 0x0, symName: '-[NSNotificationCenter(NotificationDelivering) fb_addObserverForName:object:queue:usingBlock:]', symObjAddr: 0x12, symBinAddr: 0x8274, symSize: 0x12 }
+  - { offset: 0xC3AF, size: 0x8, addend: 0x0, symName: '-[NSNotificationCenter(NotificationDelivering) fb_removeObserver:]', symObjAddr: 0x24, symBinAddr: 0x8286, symSize: 0x12 }
+  - { offset: 0xCB7D, size: 0x8, addend: 0x0, symName: '-[NSURLSession(URLSessionProviding) fb_dataTaskWithRequest:completionHandler:]', symObjAddr: 0x0, symBinAddr: 0x8298, symSize: 0x12 }
+  - { offset: 0xCB9C, size: 0x8, addend: 0x0, symName: _FBLinkable_NSURLSession_URLSessionProviding, symObjAddr: 0x28, symBinAddr: 0xEB60, symSize: 0x0 }
+  - { offset: 0xCD8A, size: 0x8, addend: 0x0, symName: '-[NSURLSession(URLSessionProviding) fb_dataTaskWithRequest:completionHandler:]', symObjAddr: 0x0, symBinAddr: 0x8298, symSize: 0x12 }
+  - { offset: 0xDAA8, size: 0x8, addend: 0x0, symName: '-[NSURLSessionTask(NetworkTask) fb_state]', symObjAddr: 0x0, symBinAddr: 0x82AA, symSize: 0x12 }
+  - { offset: 0xDAC7, size: 0x8, addend: 0x0, symName: _FBLinkable_NSURLSessionTask_NetworkTask, symObjAddr: 0x38, symBinAddr: 0xEC28, symSize: 0x0 }
+  - { offset: 0xDBB8, size: 0x8, addend: 0x0, symName: '-[NSURLSessionTask(NetworkTask) fb_state]', symObjAddr: 0x0, symBinAddr: 0x82AA, symSize: 0x12 }
+  - { offset: 0xDBFD, size: 0x8, addend: 0x0, symName: '-[NSURLSessionTask(NetworkTask) fb_resume]', symObjAddr: 0x12, symBinAddr: 0x82BC, symSize: 0x12 }
+  - { offset: 0xDC3E, size: 0x8, addend: 0x0, symName: '-[NSURLSessionTask(NetworkTask) fb_cancel]', symObjAddr: 0x24, symBinAddr: 0x82CE, symSize: 0x12 }
+  - { offset: 0xE5DA, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_integerForKey:]', symObjAddr: 0x0, symBinAddr: 0x82E0, symSize: 0x12 }
+  - { offset: 0xE5F3, size: 0x8, addend: 0x0, symName: _FBLink_NSUserDefaults_DataPersisting, symObjAddr: 0x110, symBinAddr: 0xC250, symSize: 0x0 }
+  - { offset: 0xE613, size: 0x8, addend: 0x0, symName: _FBLinkable_NSUserDefaults_DataPersisting, symObjAddr: 0xA8, symBinAddr: 0xEC90, symSize: 0x0 }
+  - { offset: 0xE623, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_integerForKey:]', symObjAddr: 0x0, symBinAddr: 0x82E0, symSize: 0x12 }
+  - { offset: 0xE67C, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_setInteger:forKey:]', symObjAddr: 0x12, symBinAddr: 0x82F2, symSize: 0x12 }
+  - { offset: 0xE6E5, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_objectForKey:]', symObjAddr: 0x24, symBinAddr: 0x8304, symSize: 0x12 }
+  - { offset: 0xE73E, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_setObject:forKey:]', symObjAddr: 0x36, symBinAddr: 0x8316, symSize: 0x12 }
+  - { offset: 0xE7A7, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_stringForKey:]', symObjAddr: 0x48, symBinAddr: 0x8328, symSize: 0x12 }
+  - { offset: 0xE800, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_dataForKey:]', symObjAddr: 0x5A, symBinAddr: 0x833A, symSize: 0x12 }
+  - { offset: 0xE859, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_boolForKey:]', symObjAddr: 0x6C, symBinAddr: 0x834C, symSize: 0x12 }
+  - { offset: 0xE8B2, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_setBool:forKey:]', symObjAddr: 0x7E, symBinAddr: 0x835E, symSize: 0x12 }
+  - { offset: 0xE91B, size: 0x8, addend: 0x0, symName: '-[NSUserDefaults(DataPersisting) fb_removeObjectForKey:]', symObjAddr: 0x90, symBinAddr: 0x8370, symSize: 0x12 }
+...
