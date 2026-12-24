@@ -6,6 +6,7 @@ CocoaPods builds. Use the original package once it supports Facebook SDK 19.1.0.
 | Changed | Why |
 |---|---|
 | iOS: Facebook SDK 19.1.0 bundled in `ios/Frameworks` | Meta publishes 19.0.1 and later only through Swift Package Manager. Versions 18.1.0 to 19.0.1 can stop an app opening on iOS 17 and 18 ([meta/facebook-ios-sdk#3997](https://github.com/meta/facebook-ios-sdk/issues/3997)) |
+| iOS: plugin code in Objective-C instead of Swift | Meta builds 19.1.0 with Swift 6.4. Older Xcode versions cannot read its Swift interface files ("Expected '{' in extension"); Objective-C uses only the headers |
 | iOS: minimum version 15.0 | Required by SDK 19.1.0 |
 | iOS: `appSwitch: .enabled` | Login opens the Facebook app when it is installed; needs `fbauth2` in `LSApplicationQueriesSchemes` |
 | iOS: `Package.swift` requires SDK 19.1.0 | Same version with Swift Package Manager (not tested) |
